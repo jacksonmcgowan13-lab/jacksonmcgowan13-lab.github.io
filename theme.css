@@ -1,0 +1,61 @@
+/* Brand tokens, sourced from each company's public brand guidelines */
+:root {
+  /* Gumloop (gumloop.com/brand/colors) agent flavors */
+  --gl-grape: #9810FA;      /* icons only, per Gumloop rules */
+  --gl-cherry: #FB3C98;
+  --gl-blueberry: #03A2FE;
+  --gl-apple: #11AC4B;
+  --gl-lemon: #FE9A00;
+  --gl-tangerine: #F15822;
+  --gl-ink: #141414;
+  --gl-surface: #F6F4EF;
+
+  /* Dropbox (brand.dropbox.com/color) */
+  --db-blue: #0061FE;
+  --db-coconut: #F7F5F2;
+  --db-graphite: #1E1919;
+  --db-azalea: #CD2F7B;
+  --db-pink: #FFAFA5;
+  --db-crimson: #9B0032;
+  --db-sunset: #FA551E;
+  --db-rust: #BE4B0A;
+  --db-tangerine: #FF8C19;
+  --db-gold: #9B6400;
+  --db-vargas: #FAD24B;
+  --db-canopy: #0F503C;
+  --db-lime: #B4DC19;
+  --db-ocean: #007891;
+  --db-zen: #14C8EB;
+  --db-navy: #283750;
+  --db-cloud: #B4C8E1;
+  --db-plum: #78286E;
+  --db-orchid: #C8AFF0;
+
+  /* LinkedIn (brand.linkedin.com extended screen palette) */
+  --li-blue: #0A66C2;
+  --li-deep: #004182;
+  --li-amber: #E7A33E;
+  --li-coral: #F5987E;
+  --li-olive: #83941F;
+  --li-slate: #38434F;
+  --li-steel: #56687A;
+  --li-sky: #DCE6F1;
+  --li-mint: #D7EBCE;
+  --li-sand: #FCE2BA;
+  --li-blush: #FADFD8;
+  --li-cream: #FDFAF5;
+
+  --night: #0E0D12;
+  --paper: #F7F5F2;
+
+  --font-gl: "Plus Jakarta Sans", "Geist", system-ui, sans-serif; /* stand-in for Gellix */
+  --font-sans: "Geist", system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --font-db: "Bricolage Grotesque", "Inter", system-ui, sans-serif; /* stand-in for Sharp Grotesk */
+  --font-db-body: "Inter", system-ui, sans-serif;                     /* stand-in for Atlas Grotesk */
+  --font-li: "Source Sans 3", "Source Sans Pro", Arial, sans-serif;   /* LinkedIn's actual brand face */
+  --font-li-serif: "Source Serif 4", Georgia, serif;
+
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+}
